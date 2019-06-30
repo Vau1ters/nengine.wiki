@@ -1,4 +1,7 @@
 Transform2を保持するコンポーネント
+
 ローカル座標localとグローバル座標globalを持つ
+
 親のTransformを登録できる
+
 globalは親のglobal*local
