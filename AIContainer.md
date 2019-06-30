@@ -1,3 +1,2 @@
-components.ai以下にあるControllerとEntityOperatorを登録する
-
-ECSっぽくなくなってしまったのでControllerを保持するだけにあとで直す
+- components.ai以下にあるControllerとEntityOperatorを登録する
+- ECSっぽくなくなってしまったのでControllerを保持するだけにあとで直す
